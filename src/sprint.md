@@ -18,3 +18,8 @@ Afficher le détail complet d’un produit.
 Priorité : 1  
 Estimation : 5  
 Permettre d’ajouter un produit au panier.
+
+### US-12 — Validation du panier
+Priorité : 1  
+Estimation : 5  
+Permettre de valider le contenu du panier avant commande.

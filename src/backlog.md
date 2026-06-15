@@ -42,15 +42,9 @@ Priorité : 1
 Estimation : 5  
 Permettre de modifier les quantités dans le panier.
 
-### US-11 — Suppression article panier
-Priorité : 1  
-Estimation : 2  
-Permettre de retirer un article du panier.
 
-### US-12 — Validation du panier
-Priorité : 1  
-Estimation : 5  
-Permettre de valider le contenu du panier avant commande.
+
+
 
 ### US-13 — Adresse de livraison
 Priorité : 1  
