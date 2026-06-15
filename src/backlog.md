@@ -35,10 +35,7 @@ Priorité : 2
 Estimation : 3  
 Permettre d’ajouter ou retirer un produit des favoris.
 
-### US-09 — Ajout au panier
-Priorité : 1  
-Estimation : 5  
-Permettre d’ajouter un produit au panier.
+
 
 ### US-10 — Modification du panier
 Priorité : 1  

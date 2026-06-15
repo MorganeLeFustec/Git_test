@@ -7,3 +7,8 @@ Permettre à un utilisateur de créer un compte client.
 Priorité : 1  
 Estimation : 3  
 Afficher le détail complet d’un produit.
+
+### US-09 — Ajout au panier
+Priorité : 1  
+Estimation : 5  
+Permettre d’ajouter un produit au panier.
