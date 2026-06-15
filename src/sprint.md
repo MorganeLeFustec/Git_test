@@ -18,3 +18,5 @@ Afficher le détail complet d’un produit.
 Priorité : 1  
 Estimation : 5  
 Permettre d’ajouter un produit au panier.
+
+gyuljlvkhlgbomhmo
