@@ -8,3 +8,8 @@ client.### US-04 — Consultation du catalogue
 Priorité : 1  
 Estimation : 5  
 Permettre de parcourir la liste des produits disponibles.
+
+### US-07 — Consultation fiche produit
+Priorité : 1  
+Estimation : 3  
+Afficher le détail complet d’un produit.
